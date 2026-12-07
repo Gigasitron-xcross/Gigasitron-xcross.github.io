@@ -1,0 +1,90 @@
+CACHE MANIFEST
+
+CACHE:
+/xcgui-makecode-web/semantic.js
+/xcgui-makecode-web/main.js
+/xcgui-makecode-web/pxtapp.js
+/xcgui-makecode-web/typescript.js
+/xcgui-makecode-web/marked/marked.min.js
+/xcgui-makecode-web/highlight.js/highlight.pack.js
+/xcgui-makecode-web/jquery.js
+/xcgui-makecode-web/pxtlib.js
+/xcgui-makecode-web/pxtcompiler.js
+/xcgui-makecode-web/pxtpy.js
+/xcgui-makecode-web/pxteditor.js
+/xcgui-makecode-web/pxtsim.js
+/xcgui-makecode-web/pxtembed.js
+/xcgui-makecode-web/pxtworker.js
+/xcgui-makecode-web/pxtweb.js
+/xcgui-makecode-web/blockly.css
+/xcgui-makecode-web/semantic.css
+/xcgui-makecode-web/rtlsemantic.css
+
+
+/xcgui-makecode-web/editor.js
+/xcgui-makecode-web/fieldeditors.js
+
+# blockly
+/xcgui-makecode-web/blockly/media/sprites.png
+/xcgui-makecode-web/blockly/media/click.mp3
+/xcgui-makecode-web/blockly/media/disconnect.wav
+/xcgui-makecode-web/blockly/media/delete.mp3
+
+# monaco; keep in sync with webapp/public/index.html
+/xcgui-makecode-web/vs/loader.js
+/xcgui-makecode-web/vs/base/worker/workerMain.js
+/xcgui-makecode-web/vs/basic-languages/bat/bat.js
+/xcgui-makecode-web/vs/basic-languages/cpp/cpp.js
+/xcgui-makecode-web/vs/basic-languages/python/python.js
+/xcgui-makecode-web/vs/basic-languages/typescript/typescript.js
+/xcgui-makecode-web/vs/basic-languages/markdown/markdown.js
+/xcgui-makecode-web/vs/editor/editor.main.css
+/xcgui-makecode-web/vs/editor/editor.main.js
+/xcgui-makecode-web/vs/editor/editor.main.nls.js
+/xcgui-makecode-web/vs/language/json/jsonMode.js
+/xcgui-makecode-web/vs/language/json/jsonWorker.js
+/xcgui-makecode-web/vs/language/typescript/tsMode.js
+/xcgui-makecode-web/vs/language/typescript/tsWorker.js
+
+# charts
+/xcgui-makecode-web/smoothie/smoothie_compressed.js
+/xcgui-makecode-web/images/Bars_black.gif
+
+# gifjs
+/xcgui-makecode-web/gifjs/gif.js
+
+# ai
+/xcgui-makecode-web/ai.0.js
+
+/xcgui-makecode-web/worker.js
+/xcgui-makecode-web/monacoworker.js
+
+# ver Mon Dec 07 2026 16:18:14 GMT+0800 (Singapore Standard Time)
+
+# target
+/xcgui-makecode-web/docs\static\providers\github-mark.png
+/xcgui-makecode-web/docs\static\providers\microsoft-logo.svg
+/xcgui-makecode-web/docs\static\providers\google-logo.svg
+/xcgui-makecode-web/docs\static\providers\clever-logo.png
+/xcgui-makecode-web/docs\static\logo.portrait.white.svg
+/xcgui-makecode-web/docs\static\logo.square.white.svg
+/xcgui-makecode-web/docs\static\logo.portrait.black.svg
+/xcgui-makecode-web/docs\static\icons\apple-touch-icon.png
+/xcgui-makecode-web/docs\static\Microsoft_logo_rgb_W-white_D-square.png
+/xcgui-makecode-web/docs\static\Microsoft_logo_rgb_W-white_D.png
+/xcgui-makecode-web/docs\static\herogallery\hero-banner.png
+/xcgui-makecode-web/docs\static\download\transfer.png
+/xcgui-makecode-web/docs\static\download\connect-microbit.gif
+/xcgui-makecode-web/docs\static\download\full-reset.gif
+/xcgui-makecode-web/docs\static\download\selecting-microbit.gif
+/xcgui-makecode-web/docs\static\download\successfully-paired.png
+/xcgui-makecode-web/docs\static\download\incompatible.png
+/xcgui-makecode-web/docs\static\download\device-forgotten.gif
+/xcgui-makecode-web/docs\static\download\browser-unpair-image.gif
+/xcgui-makecode-web/docs\static\winapp.PNG
+/xcgui-makecode-web/docs\static\profile\microbit-cloud.png
+
+/xcgui-makecode-web/target.js
+
+NETWORK:
+*

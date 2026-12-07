@@ -1,0 +1,1 @@
+self.MonacoEnvironment={baseUrl:"/xcgui-makecode-web/"},importScripts("/xcgui-makecode-web/vs/base/worker/workerMain.js");

@@ -1,0 +1,19 @@
+CACHE MANIFEST
+
+CACHE:
+/xcgui-makecode-web/pxtsim.js
+/xcgui-makecode-web/sim.js
+
+/xcgui-makecode-web/sounds/giggle.wav
+/xcgui-makecode-web/sounds/happy.wav
+/xcgui-makecode-web/sounds/hello.wav
+/xcgui-makecode-web/sounds/mysterious.wav
+/xcgui-makecode-web/sounds/sad.wav
+/xcgui-makecode-web/sounds/slide.wav
+/xcgui-makecode-web/sounds/soaring.wav
+/xcgui-makecode-web/sounds/spring.wav
+/xcgui-makecode-web/sounds/twinkle.wav
+/xcgui-makecode-web/sounds/yawn.wav
+
+NETWORK:
+*
