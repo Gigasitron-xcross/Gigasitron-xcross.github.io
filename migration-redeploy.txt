@@ -1,1 +1,1 @@
-XC_GUI migrated to root repository
+XC_GUI migrated to root repository.
