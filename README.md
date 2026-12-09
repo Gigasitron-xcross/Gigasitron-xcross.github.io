@@ -19,6 +19,20 @@ Developed by **GIGASITRON X-Cross**.
 
 > **Board compatibility:** This customized editor targets **BBC micro:bit V2 only**. It is not intended for the original micro:bit V1.
 
+> **Important — External extensions are not supported:** This customized XC_GUI MakeCode editor is intended for its bundled XC_GUI functionality. **Do not add third-party MakeCode extensions** (for example, Cutebot) expecting them to compile or download successfully. See the limitation below.
+
+## External MakeCode extensions — not supported
+
+**External/third-party MakeCode extensions are currently not supported in the XC_GUI hosted editor.** An external extension may be found, downloaded, or added to the Blocks toolbox, but **this does not mean the resulting project can generate a working `.hex` file**.
+
+The XC_GUI website is statically hosted on GitHub Pages and relies on **precompiled native HEX firmware images**. When an external extension introduces native C++ code or changes native dependencies, its combination with XC_GUI may require a different HEX image that is not available in the site's `hexcache/` directory. The hosted editor does not provide an on-demand native compilation service to generate missing images.
+
+- **Supported usage:** Use the built-in XC_GUI blocks, features, tutorials, and example projects provided with this editor.
+- **Unsupported usage:** Adding external MakeCode extensions or importing projects that depend on them. Such projects may display blocks but fail at firmware compilation or HEX download.
+- **Alternative:** For projects requiring third-party extensions, use the [official MakeCode micro:bit editor](https://makecode.microbit.org/) separately; XC_GUI's proprietary native functionality is not necessarily available there.
+
+This is a **current limitation**, not a restriction of the BBC micro:bit V2 hardware itself. Support may be revisited if compatible native build and firmware-cache infrastructure becomes available.
+
 ## Get started
 
 ### What you need
@@ -39,6 +53,8 @@ Developed by **GIGASITRON X-Cross**.
 7. Check the output on your connected LCD.
 
 **Important:** The micro:bit's built-in LED matrix is not the same as an external XC_GUI LCD. Follow the wiring and power requirements for your specific LCD module.
+
+**Extension limitation:** Do not add external MakeCode extensions to projects in this hosted editor. They are not supported and may prevent HEX download.
 
 ## Tutorials and examples
 
@@ -88,6 +104,8 @@ Gigasitron-xcross.github.io/
 
 - The deployed editor is configured for the **`mbcodal` (micro:bit V2)** variant.
 - Firmware compilation depends on the **prebuilt HEX cache** distributed with the static site. When publishing an updated editor, ensure the required cache files are included.
+- **External extensions are not supported** in the published editor. Merely downloading extension source files or changing GitHub proxy settings does not create the required native firmware cache for new C++ extension combinations.
+- Do not advertise compatibility with third-party extensions until a complete extension-plus-XC_GUI native build and HEX-cache delivery workflow has been implemented and verified.
 - Regenerate the static site using the separate PXT development environment, then publish its output under `xcgui-makecode-web/` in this repository.
 - Preserve the root-level gallery and documentation assets when updating the generated site.
 - After each deployment, test an XC_GUI LCD project, tutorial images, and HEX download on actual micro:bit V2 hardware.
